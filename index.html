@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus - Modern SaaS Platform</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVBAR
+         ============================================ -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                Nex<span>us</span>
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list fs-4"></i>
+            </button>
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Home</a>
+                    </li>
+                    
+                    <!-- Mega Menu Item -->
+                    <li class="nav-item has-mega-menu position-static">
+                        <a class="nav-link" href="#features">Features <i class="bi bi-chevron-down ms-1 small"></i></a>
+                        <div class="mega-menu">
+                            <div class="container">
+                                <div class="row g-4">
+                                    <!-- Column 1 -->
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="mega-menu-item">
+                                            <div class="mega-menu-icon">
+                                                <i class="bi bi-lightning-charge"></i>
+                                            </div>
+                                            <h6 class="fw-bold mb-2">Lightning Fast</h6>
+                                            <p class="text-muted small mb-0">Optimized performance with sub-second load times across all devices.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="mega-menu-item">
+                                            <div class="mega-menu-icon">
+                                                <i class="bi bi-shield-check"></i>
+                                            </div>
+                                            <h6 class="fw-bold mb-2">Enterprise Security</h6>
+                                            <p class="text-muted small mb-0">Bank-level encryption and compliance with global security standards.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="mega-menu-item">
+                                            <div class="mega-menu-icon">
+                                                <i class="bi bi-graph-up-arrow"></i>
+                                            </div>
+                                            <h6 class="fw-bold mb-2">Advanced Analytics</h6>
+                                            <p class="text-muted small mb-0">Real-time insights and comprehensive reporting dashboards.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-lg-3">
+                                        <div class="mega-menu-item">
+                                            <div class="mega-menu-icon">
+                                                <i class="bi bi-puzzle"></i>
+                                            </div>
+                                            <h6 class="fw-bold mb-2">Integrations</h6>
+                                            <p class="text-muted small mb-0">Connect with 200+ tools including Slack, Notion, and more.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Column 2 - Additional Features -->
+                                    <div class="col-12 border-top pt-4 mt-2">
+                                        <div class="row">
+                                            <div class="col-md-6 col-lg-3">
+                                                <div class="mega-menu-item">
+                                                    <div class="mega-menu-icon">
+                                                        <i class="bi bi-people"></i>
+                                                    </div>
+                                                    <h6 class="fw-bold mb-2">Team Collaboration</h6>
+                                                    <p class="text-muted small mb-0">Work together seamlessly with real-time collaboration features.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6 col-lg-3">
+                                                <div class="mega-menu-item">
+                                                    <div class="mega-menu-icon">
+                                                        <i class="bi bi-phone"></i>
+                                                    </div>
+                                                    <h6 class="fw-bold mb-2">Mobile Ready</h6>
+                                                    <p class="text-muted small mb-0">Native apps for iOS and Android with full feature parity.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6 col-lg-3">
+                                                <div class="mega-menu-item">
+                                                    <div class="mega-menu-icon">
+                                                        <i class="bi bi-headset"></i>
+                                                    </div>
+                                                    <h6 class="fw-bold mb-2">24/7 Support</h6>
+                                                    <p class="text-muted small mb-0">Dedicated support team available around the clock.</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6 col-lg-3">
+                                                <div class="mega-menu-item">
+                                                    <div class="mega-menu-icon">
+                                                        <i class="bi bi-gear"></i>
+                                                    </div>
+                                                    <h6 class="fw-bold mb-2">Custom Workflows</h6>
+                                                    <p class="text-muted small mb-0">Build automated workflows tailored to your business needs.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Right Side Items -->
+                <div class="d-flex align-items-center gap-3">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <i class="bi bi-moon-fill" id="themeIcon"></i>
+                    </button>
+                    <a href="#cta" class="btn btn-primary-custom d-none d-lg-inline-block">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero-section" id="hero">
+        <!-- YouTube Video Background -->
+        <!-- Updated Video ID: ApXoWvfEYVU -->
+        <div class="hero-video-bg">
+            <iframe 
+                src="https://www.youtube.com/embed/ApXoWvfEYVU?autoplay=1&mute=1&loop=1&playlist=ApXoWvfEYVU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&enablejsapi=1" 
+                frameborder="0" 
+                allow="autoplay; encrypted-media" 
+                allowfullscreen
+                title="Background Video">
+            </iframe>
+        </div>
+        
+        <!-- Dark Overlay -->
+        <div class="hero-overlay"></div>
+        
+        <!-- Floating Particles -->
+        <div class="hero-particles" id="particles"></div>
+        
+        <!-- Hero Content -->
+        <div class="container hero-content">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-6">
+                    <div class="animate-fade-in-up">
+                        <span class="hero-badge">
+                            <i class="bi bi-stars"></i>
+                            Trusted by 10,000+ teams worldwide
+                        </span>
+                    </div>
+                    
+                    <h1 class="hero-title animate-fade-in-up animate-delay-1">
+                        Build Better Products <span class="highlight">Faster</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle animate-fade-in-up animate-delay-2">
+                        Streamline your workflow, collaborate seamlessly, and ship products at lightning speed. The all-in-one platform for modern teams.
+                    </p>
+                    
+                    <div class="d-flex flex-wrap gap-3 animate-fade-in-up animate-delay-3">
+                        <a href="#pricing" class="btn btn-primary-custom">
+                            Start Free Trial
+                            <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                        <a href="#features" class="btn btn-outline-custom">
+                            <i class="bi bi-play-circle me-2"></i>
+                            Watch Demo
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="hero-stats">
+                        <div class="row g-4">
+                            <div class="col-4 stat-item">
+                                <div class="stat-number" data-count="10">0</div>
+                                <div class="stat-label">K+ Users</div>
+                            </div>
+                            <div class="col-4 stat-item">
+                                <div class="stat-number" data-count="99">0</div>
+                                <div class="stat-label">% Uptime</div>
+                            </div>
+                            <div class="col-4 stat-item">
+                                <div class="stat-number" data-count="50">0</div>
+                                <div class="stat-label">+ Countries</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 hero-image-container d-none d-lg-block">
+                    <div class="animate-fade-in-up animate-delay-4">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" 
+                             alt="Team collaboration dashboard" 
+                             class="hero-image img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FEATURES SECTION
+         ============================================ -->
+    <section class="py-5" id="features">
+        <div class="container py-5">
+            <!-- Section Header -->
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Powerful Features for Modern Teams</h2>
+                <p class="section-subtitle">
+                    Everything you need to manage projects, collaborate with your team, and deliver exceptional results.
+                </p>
+            </div>
+            
+            <!-- Features Grid -->
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                        </div>
+                        <h3 class="feature-title">Lightning Fast Performance</h3>
+                        <p class="feature-text">Optimized for speed with sub-100ms response times. Your team stays productive without waiting on slow software.</p>
+                    </div>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-shield-lock-fill"></i>
+                        </div>
+                        <h3 class="feature-title">Enterprise-Grade Security</h3>
+                        <p class="feature-text">SOC 2 compliant with end-to-end encryption. Your data is protected with the same standards used by Fortune 500 companies.</p>
+                    </div>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h3 class="feature-title">Advanced Analytics</h3>
+                        <p class="feature-text">Real-time dashboards and custom reports. Make data-driven decisions with insights at your fingertips.</p>
+                    </div>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+                        <h3 class="feature-title">Team Collaboration</h3>
+                        <p class="feature-text">Real-time editing, comments, and @mentions. Keep everyone aligned and moving forward together.</p>
+                    </div>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-plug-fill"></i>
+                        </div>
+                        <h3 class="feature-title">Seamless Integrations</h3>
+                        <p class="feature-text">Connect with 200+ tools you already use. Slack, GitHub, Jira, Figma, and many more integrations available.</p>
+                    </div>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-robot"></i>
+                        </div>
+                        <h3 class="feature-title">AI-Powered Automation</h3>
+                        <p class="feature-text">Automate repetitive tasks with intelligent workflows. Let AI handle the routine while you focus on what matters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section class="about-section py-5" id="about">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <!-- Image Column -->
+                <div class="col-lg-6 reveal">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=450&fit=crop" 
+                             alt="Team working together" 
+                             class="about-image">
+                        <div class="about-badge d-none d-md-block">
+                            <div class="about-badge-number">8+</div>
+                            <div class="about-badge-text">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Content Column -->
+                <div class="col-lg-6 reveal">
+                    <h2 class="section-title mb-4">Why Teams Choose Nexus</h2>
+                    <p class="text-secondary mb-4">
+                        We've built Nexus from the ground up to solve the real challenges modern teams face. No bloat, no unnecessary features—just the tools you need to succeed.
+                    </p>
+                    
+                    <ul class="about-list">
+                        <li class="about-list-item">
+                            <span class="about-list-icon">
+                                <i class="bi bi-check2"></i>
+                            </span>
+                            <div>
+                                <strong class="d-block">Reduce development time by 40%</strong>
+                                <span class="text-secondary">Our streamlined workflows eliminate bottlenecks and accelerate delivery.</span>
+                            </div>
+                        </li>
+                        <li class="about-list-item">
+                            <span class="about-list-icon">
+                                <i class="bi bi-check2"></i>
+                            </span>
+                            <div>
+                                <strong class="d-block">Improve team productivity by 60%</strong>
+                                <span class="text-secondary">Smart automation handles repetitive tasks so your team can focus on high-value work.</span>
+                            </div>
+                        </li>
+                        <li class="about-list-item">
+                            <span class="about-list-icon">
+                                <i class="bi bi-check2"></i>
+                            </span>
+                            <div>
+                                <strong class="d-block">Zero learning curve</strong>
+                                <span class="text-secondary">Intuitive design means your team is productive from day one.</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <a href="#cta" class="btn btn-primary-custom mt-3">
+                        Learn More About Us
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PRICING SECTION
+         ============================================ -->
+    <section class="py-5" id="pricing">
+        <div class="container py-5">
+            <!-- Section Header -->
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">
+                    Choose the plan that's right for your team. All plans include a 14-day free trial.
+                </p>
+            </div>
+            
+            <!-- Pricing Cards -->
+            <div class="row g-4 justify-content-center">
+                <!-- Starter Plan -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="pricing-card">
+                        <div class="pricing-name">Starter</div>
+                        <div class="pricing-price">$12<span>/month</span></div>
+                        <p class="text-muted mt-2">Perfect for small teams getting started.</p>
+                        
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Up to 5 team members</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 10GB storage</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Basic analytics</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Email support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 5 integrations</li>
+                        </ul>
+                        
+                        <button class="btn btn-outline-custom w-100">
+                            Get Started
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Pro Plan (Featured) -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="pricing-card featured">
+                        <span class="pricing-badge">Most Popular</span>
+                        <div class="pricing-name">Professional</div>
+                        <div class="pricing-price">$29<span>/month</span></div>
+                        <p class="text-muted mt-2">Best for growing teams and businesses.</p>
+                        
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Up to 20 team members</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 100GB storage</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Advanced analytics</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Priority support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Unlimited integrations</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom workflows</li>
+                        </ul>
+                        
+                        <button class="btn btn-primary-custom w-100">
+                            Start Free Trial
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="pricing-card">
+                        <div class="pricing-name">Enterprise</div>
+                        <div class="pricing-price">$79<span>/month</span></div>
+                        <p class="text-muted mt-2">For large organizations with custom needs.</p>
+                        
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check-circle-fill"></i> Unlimited team members</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Unlimited storage</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom analytics</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 24/7 dedicated support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> SSO & SAML</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom contracts</li>
+                        </ul>
+                        
+                        <button class="btn btn-outline-custom w-100">
+                            Contact Sales
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS SECTION
+         ============================================ -->
+    <section class="testimonials-section py-5" id="testimonials">
+        <div class="container py-5">
+            <!-- Section Header -->
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Loved by Teams Worldwide</h2>
+                <p class="section-subtitle">
+                    See what our customers have to say about their experience with Nexus.
+                </p>
+            </div>
+            
+            <!-- Testimonials Grid -->
+            <div class="row g-4">
+                <!-- Testimonial 1 -->
+                <div class="col-md-4 reveal">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Nexus transformed how our team works. We've cut our project delivery time by 40% and everyone actually enjoys using it."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" 
+                                 alt="Sarah Chen" 
+                                 class="testimonial-avatar">
+                            <div>
+                                <div class="testimonial-name">Sarah Chen</div>
+                                <div class="testimonial-role">Product Lead, Stripe</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="col-md-4 reveal">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The integrations are seamless. We connected all our tools in minutes and the automation features alone save us 10+ hours per week."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" 
+                                 alt="Marcus Johnson" 
+                                 class="testimonial-avatar">
+                            <div>
+                                <div class="testimonial-name">Marcus Johnson</div>
+                                <div class="testimonial-role">CTO, Vercel</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="col-md-4 reveal">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Finally, a tool that doesn't try to do everything poorly. Nexus focuses on what matters and does it exceptionally well."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" 
+                                 alt="Emily Rodriguez" 
+                                 class="testimonial-avatar">
+                            <div>
+                                <div class="testimonial-name">Emily Rodriguez</div>
+                                <div class="testimonial-role">Engineering Manager, Linear</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA SECTION
+         ============================================ -->
+    <section class="cta-section py-5" id="cta">
+        <div class="container py-5 text-center position-relative">
+            <h2 class="cta-title reveal">Ready to Transform Your Workflow?</h2>
+            <p class="cta-text reveal">
+                Join over 10,000 teams already using Nexus to build better products faster. Start your free trial today.
+            </p>
+            
+            <div class="d-flex flex-wrap justify-content-center gap-3 reveal">
+                <a href="#pricing" class="btn btn-primary-custom btn-lg">
+                    Start Free Trial
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline-custom btn-lg">
+                    Schedule a Demo
+                </a>
+            </div>
+            
+            <p class="text-white-50 mt-4 small reveal">
+                <i class="bi bi-check-circle me-1"></i>
+                No credit card required
+                <span class="mx-2">|</span>
+                <i class="bi bi-check-circle me-1"></i>
+                14-day free trial
+                <span class="mx-2">|</span>
+                <i class="bi bi-check-circle me-1"></i>
+                Cancel anytime
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer py-5" id="contact">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <!-- Brand Column -->
+                <div class="col-lg-4">
+                    <div class="footer-brand">Nex<span>us</span></div>
+                    <p class="mb-4">
+                        The all-in-one platform for modern teams. Build better products, faster.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Product Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="footer-title">Product</h6>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">API Docs</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="footer-title">Company</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Resources Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="footer-title">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Templates</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Legal Links -->
+                <div class="col-6 col-lg-2">
+                    <h6 class="footer-title">Legal</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">GDPR</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 small">
+                        2024 Nexus. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <p class="mb-0 small">
+                        Made with <i class="bi bi-heart-fill text-danger"></i> for teams everywhere
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="scripts.js"></script>
+</body>
+</html>
